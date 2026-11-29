@@ -8,11 +8,11 @@ Handy command-line helpers for SonicDE, for tasks like opening files, running pr
 
 ## 6.8.0 (2026-10-20)
 
-- Behind the scenes: version number update.
+No SonicDE-specific changes in this release; it brings the package up to date with upstream.
 
 ## 6.7.5 (2026-09-12)
 
-- Behind the scenes: version number update.
+No SonicDE-specific changes in this release; it brings the package up to date with upstream.
 
 ## 6.7.4 (2026-08-03)
 
