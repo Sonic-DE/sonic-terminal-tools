@@ -2,6 +2,10 @@
 
 Handy command-line helpers for SonicDE, for tasks like opening files, running programs as another user and editing file types.
 
+## 6.8.4 (2026-12-29)
+
+No SonicDE-specific changes in this release; it brings the package up to date with upstream.
+
 ## 6.8.2 (2026-11-10)
 
 - Behind the scenes: the system information tool uses QXLibre for X11 when it's installed, going back to Qt's own X11 support when it isn't.
